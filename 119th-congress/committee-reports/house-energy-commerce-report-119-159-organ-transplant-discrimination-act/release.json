@@ -1,0 +1,22 @@
+{
+  "id": "organ-committee-report-119-159",
+  "document_type": "House committee report",
+  "released_by": "House Committee on Energy and Commerce",
+  "released_at": null,
+  "official_source_date": "2025-06-12",
+  "release_time_precision": "date-only",
+  "date_basis": "Report ordered printed June 12; exact public posting time unknown; Git author date uses noon UTC solely as a placeholder.",
+  "retrieved_at": "2026-12-12T20:04:18+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "source_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt159/pdf/CRPT-119hrpt159.pdf",
+  "sha256": "7e90c982a963ea122c935232863cafd3bfce29a06f37db703156528bc8f7b2d9",
+  "source_path": "119th-congress/committee-reports/house-energy-commerce-report-119-159-organ-transplant-discrimination-act/official-source.pdf",
+  "text_path": "119th-congress/committee-reports/house-energy-commerce-report-119-159-organ-transplant-discrimination-act/report-text.txt",
+  "comparison_sha256": "35ac9f9815025fb672c093cfdc1072dcba0a05dc0834f812d7748350259390c3",
+  "bill": "H.R. 1520",
+  "report_number": "H. Rept. 119-159",
+  "related_release": "organ-house-reported-2025-06-12",
+  "official_vote_page": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt159/pdf/CRPT-119hrpt159.pdf#page=4",
+  "extraction": "All seven pages in PDF order. Extracted selectable text and removed printing-control footers; visually compared the page 4 raster table with the previously verified committee roll-call transcript and inserted its 54 labeled rows.",
+  "disposition_note": "Committee report recommends the bill without amendment and records the April 29 committee vote (46–1). Not House floor passage and not a new bill-text version."
+}
