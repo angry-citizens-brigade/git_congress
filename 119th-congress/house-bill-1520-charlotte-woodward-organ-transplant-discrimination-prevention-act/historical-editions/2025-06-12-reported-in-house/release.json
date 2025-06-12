@@ -1,0 +1,27 @@
+{
+  "id": "organ-house-reported-2025-06-12",
+  "document_type": "Bill text",
+  "edition": "Reported in House (RH)",
+  "released_by": "U.S. House of Representatives",
+  "released_at": null,
+  "official_source_date": "2025-06-12",
+  "release_time_precision": "date-only",
+  "date_basis": "Dated House print; exact public posting time not established. Noon UTC is a Git date placeholder.",
+  "retrieved_at": "2026-12-12T14:02:24+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520rh/xml/BILLS-119hr1520rh.xml",
+  "sha256": "d0de369ea14d54c0649c142600c192f5f8cdc55d1a3ddb3ba5ca9917a8b4b594",
+  "source_path": "119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act/historical-editions/2025-06-12-reported-in-house/official-source.xml",
+  "text_path": "119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act/historical-editions/2025-06-12-reported-in-house/reported-bill-text.txt",
+  "text_sha256": "f668dbc0e915f22e889fcbe540c2cfdd688f20b57901c22e8c980a8380c549f3",
+  "bill": "H.R. 1520",
+  "flock_record": "organ-house-report",
+  "branch": "119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act",
+  "related_report": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt159/pdf/CRPT-119hrpt159.pdf",
+  "historical_snapshot": true,
+  "comparison_note": "The 138 ordered section headings, enumerators, and text blocks match the February 24 introduced edition and June 23 House-passed edition after normalizing whitespace. This distinct reported print was backfilled without replacing the current bill-text.txt or rewriting history.",
+  "comparison_sources": [
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr1520ih/xml/BILLS-119hr1520ih.xml",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eh/xml/BILLS-119hr1520eh.xml"
+  ]
+}
