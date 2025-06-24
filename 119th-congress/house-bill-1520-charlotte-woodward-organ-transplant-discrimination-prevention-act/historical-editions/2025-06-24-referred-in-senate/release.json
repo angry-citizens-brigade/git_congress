@@ -1,0 +1,28 @@
+{
+  "id": "organ-senate-referred-2025-06-24",
+  "document_type": "Bill text",
+  "edition": "Referred in Senate (RFS)",
+  "released_by": "U.S. Senate",
+  "released_at": null,
+  "official_source_date": "2025-06-24",
+  "release_time_precision": "date-only",
+  "date_basis": "Official print dates the Senate referral; exact public posting time is unknown. Git author date uses noon UTC solely as a date placeholder.",
+  "retrieved_at": "2026-12-12T21:00:18+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520rfs/xml/BILLS-119hr1520rfs.xml",
+  "sha256": "80b9a3534728e29299cd73912c30dacb4048d5d09178f033abd0ace9f93e958a",
+  "source_path": "119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act/historical-editions/2025-06-24-referred-in-senate/official-source.xml",
+  "text_path": "119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act/historical-editions/2025-06-24-referred-in-senate/referred-bill-text.txt",
+  "comparison_sha256": "58c2b4306aaaa54d685ead01f9d1c99f97e5b85f2886d477311f469758ea9245",
+  "bill": "H.R. 1520",
+  "related_release": "organ-house-passed",
+  "official_edition": "https://www.govinfo.gov/app/details/BILLS-119hr1520rfs",
+  "reading_source": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520rfs/html/BILLS-119hr1520rfs.htm",
+  "extraction": "Complete GovInfo preformatted rendering, decoded HTML entities and removed only line-end padding.",
+  "historical_snapshot": true,
+  "disposition_note": "The Senate received the House bill, read it twice, and referred it to its Health, Education, Labor, and Pensions Committee. This is not Senate passage or a change to the current bill text.",
+  "comparison_note": "Operative language matches the June 23 House-engrossed print after removing formatting whitespace and one layout hyphen in the word greater. The Senate referral cover is different.",
+  "comparison_sources": [
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eh/xml/BILLS-119hr1520eh.xml"
+  ]
+}
