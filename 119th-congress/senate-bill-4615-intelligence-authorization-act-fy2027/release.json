@@ -1,0 +1,17 @@
+{
+  "id": "intel-bill",
+  "document_type": "Bill text",
+  "released_by": "Senate Select Committee on Intelligence",
+  "released_at": null,
+  "official_source_date": "2026-05-20",
+  "release_time_precision": "date-only",
+  "date_basis": "Print or dated release; exact public posting clock not established",
+  "retrieved_at": "2026-12-11T22:15:33+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4615pcs/html/BILLS-119s4615pcs.htm",
+  "sha256": "500446320a317047a7399c9eedb6ddf60348c121b59c146015d7ec62854bacce",
+  "source_path": "119th-congress/senate-bill-4615-intelligence-authorization-act-fy2027/official-source.html",
+  "text_path": "119th-congress/senate-bill-4615-intelligence-authorization-act-fy2027/bill-text.txt",
+  "bill": "S. 4615",
+  "flock_record": "intel-bill"
+}
