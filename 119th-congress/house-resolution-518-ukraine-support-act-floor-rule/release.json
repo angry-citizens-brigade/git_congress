@@ -1,19 +1,21 @@
 {
-  "id": "ukraine-rule-introduced",
+  "id": "ukraine-rule-house-agreed",
   "document_type": "House resolution text",
   "released_by": "U.S. House of Representatives",
   "released_at": null,
-  "official_source_date": "2025-06-17",
+  "official_source_date": "2026-06-04",
   "release_time_precision": "date-only",
   "date_basis": "Official edition date; exact public posting clock not established",
   "retrieved_at": "2026-12-12T00:03:57+00:00",
   "retrieved_by": "Git Congress Importer (Brigade)",
-  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hres518ih/html/BILLS-119hres518ih.htm",
-  "sha256": "3c71620e044466ca1b58e06f556e6429d688e5b00510c001d6a8d85670293052",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hres518eh/html/BILLS-119hres518eh.htm",
+  "sha256": "d95cf892cde2b1dae14423b798023472aa2fda3c28d12078b3d9be624f74c9e0",
   "source_path": "119th-congress/house-resolution-518-ukraine-support-act-floor-rule/official-source.html",
   "text_path": "119th-congress/house-resolution-518-ukraine-support-act-floor-rule/resolution-text.txt",
-  "comparison_sha256": "76e129291b4a6458a2a6da5c4b81e6c446d32bac6190b7760fb4f213b5c7d762",
+  "comparison_sha256": "6f06b28080b1ef132339a6648d8124d18d4a30a9a94e76eea90701fea2fe7b97",
   "bill": "H.Res. 518",
-  "flock_record": "ukraine-rule-introduced",
-  "edition": "Introduced in House"
+  "flock_record": "ukraine-rule-vote",
+  "edition": "Engrossed in House",
+  "house_roll_call": "https://clerk.house.gov/Votes/2026206",
+  "comparison_note": "Operative word and number tokens match the introduced edition; the official headers differ."
 }
