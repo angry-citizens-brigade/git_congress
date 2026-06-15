@@ -1,0 +1,17 @@
+{
+  "id": "senate-bill",
+  "document_type": "Bill text",
+  "released_by": "Senate Armed Services Committee",
+  "released_at": null,
+  "official_source_date": "2026-06-15",
+  "release_time_precision": "date-only",
+  "date_basis": "Print or dated release; exact public posting clock not established",
+  "retrieved_at": "2026-12-11T22:15:33+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4784rs/html/BILLS-119s4784rs.htm",
+  "sha256": "fe00539fab78f4329cabba1ec5c3543a3a6bd7d6d2ce0304b738de9cef6b9723",
+  "source_path": "119th-congress/senate-bill-4784-national-defense-authorization-act-fy2027/official-source.html",
+  "text_path": "119th-congress/senate-bill-4784-national-defense-authorization-act-fy2027/bill-text.txt",
+  "bill": "S. 4784",
+  "flock_record": "senate-bill"
+}
