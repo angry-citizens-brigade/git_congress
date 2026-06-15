@@ -1,17 +1,17 @@
 {
-  "id": "house-ndaa-introduced",
+  "id": "house-draft",
   "document_type": "Bill text",
-  "released_by": "U.S. House of Representatives",
+  "released_by": "House Armed Services Committee",
   "released_at": null,
-  "official_source_date": "2026-05-13",
+  "official_source_date": "2026-06-15",
   "release_time_precision": "date-only",
   "date_basis": "Print or dated release; exact public posting clock not established",
-  "retrieved_at": "2026-12-11T22:15:33+00:00",
+  "retrieved_at": "2026-12-11T22:15:34+00:00",
   "retrieved_by": "Git Congress Importer (Brigade)",
-  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8800ih/html/BILLS-119hr8800ih.htm",
-  "sha256": "fac39fbcb28996c731a04215ffb99b87275e6266794aacbab2703f1fe5d97018",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8800rh/html/BILLS-119hr8800rh.htm",
+  "sha256": "d7556cb4bb10fe2096ef04ca30d8a34acf09b08f1101f6d74df84ddcbab18787",
   "source_path": "119th-congress/house-bill-8800-national-defense-authorization-act-fy2027/official-source.html",
   "text_path": "119th-congress/house-bill-8800-national-defense-authorization-act-fy2027/bill-text.txt",
   "bill": "H.R. 8800",
-  "flock_record": "house-ndaa-introduced"
+  "flock_record": "house-draft"
 }
