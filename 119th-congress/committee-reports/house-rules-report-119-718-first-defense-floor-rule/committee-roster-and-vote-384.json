@@ -1,0 +1,157 @@
+{
+  "committee": "House Committee on Rules",
+  "as_of": "2026-06-30",
+  "roster_source": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt718/html/CRPT-119hrpt718.htm",
+  "vote": 384,
+  "question": "Report the rule, not passage of the defense bill",
+  "tally": {
+    "Yea": 8,
+    "Nay": 4,
+    "No vote recorded": 1
+  },
+  "members": [
+    {
+      "name": "Virginia Foxx",
+      "role": "Chair",
+      "party": "R",
+      "state": "NC",
+      "district": "05",
+      "public_dc_phone": "202-225-2071",
+      "bioguide": "F000450",
+      "contact_source": "https://clerk.house.gov/members/F000450",
+      "vote": "Yea"
+    },
+    {
+      "name": "Michelle Fischbach",
+      "role": "Member",
+      "party": "R",
+      "state": "MN",
+      "district": "07",
+      "public_dc_phone": "202-225-2165",
+      "bioguide": "F000470",
+      "contact_source": "https://clerk.house.gov/members/F000470",
+      "vote": "Yea"
+    },
+    {
+      "name": "Ralph Norman",
+      "role": "Member",
+      "party": "R",
+      "state": "SC",
+      "district": "05",
+      "public_dc_phone": "202-225-5501",
+      "bioguide": "N000190",
+      "contact_source": "https://clerk.house.gov/members/N000190",
+      "vote": "Yea"
+    },
+    {
+      "name": "Chip Roy",
+      "role": "Member",
+      "party": "R",
+      "state": "TX",
+      "district": "21",
+      "public_dc_phone": "202-225-4236",
+      "bioguide": "R000614",
+      "contact_source": "https://clerk.house.gov/members/R000614",
+      "vote": "No vote recorded"
+    },
+    {
+      "name": "Erin Houchin",
+      "role": "Member",
+      "party": "R",
+      "state": "IN",
+      "district": "09",
+      "public_dc_phone": "202-225-5315",
+      "bioguide": "H001093",
+      "contact_source": "https://clerk.house.gov/members/H001093",
+      "vote": "Yea"
+    },
+    {
+      "name": "Nicholas A. Langworthy",
+      "role": "Member",
+      "party": "R",
+      "state": "NY",
+      "district": "23",
+      "public_dc_phone": "202-225-3161",
+      "bioguide": "L000600",
+      "contact_source": "https://clerk.house.gov/members/L000600",
+      "vote": "Yea"
+    },
+    {
+      "name": "Austin Scott",
+      "role": "Member; moved to report the rule",
+      "party": "R",
+      "state": "GA",
+      "district": "08",
+      "public_dc_phone": "202-225-6531",
+      "bioguide": "S001189",
+      "contact_source": "https://clerk.house.gov/members/S001189",
+      "vote": "Yea"
+    },
+    {
+      "name": "H. Morgan Griffith",
+      "role": "Member",
+      "party": "R",
+      "state": "VA",
+      "district": "09",
+      "public_dc_phone": "202-225-3861",
+      "bioguide": "G000568",
+      "contact_source": "https://clerk.house.gov/members/G000568",
+      "vote": "Yea"
+    },
+    {
+      "name": "Brian Jack",
+      "role": "Member",
+      "party": "R",
+      "state": "GA",
+      "district": "03",
+      "public_dc_phone": "202-225-5901",
+      "bioguide": "J000311",
+      "contact_source": "https://clerk.house.gov/members/J000311",
+      "vote": "Yea"
+    },
+    {
+      "name": "James P. McGovern",
+      "role": "Ranking member",
+      "party": "D",
+      "state": "MA",
+      "district": "02",
+      "public_dc_phone": "202-225-6101",
+      "bioguide": "M000312",
+      "contact_source": "https://clerk.house.gov/members/M000312",
+      "vote": "Nay"
+    },
+    {
+      "name": "Mary Gay Scanlon",
+      "role": "Member",
+      "party": "D",
+      "state": "PA",
+      "district": "05",
+      "public_dc_phone": "202-225-2011",
+      "bioguide": "S001205",
+      "contact_source": "https://clerk.house.gov/members/S001205",
+      "vote": "Nay"
+    },
+    {
+      "name": "Joe Neguse",
+      "role": "Member",
+      "party": "D",
+      "state": "CO",
+      "district": "02",
+      "public_dc_phone": "202-225-2161",
+      "bioguide": "N000191",
+      "contact_source": "https://clerk.house.gov/members/N000191",
+      "vote": "Nay"
+    },
+    {
+      "name": "Teresa Leger Fernández",
+      "role": "Member",
+      "party": "D",
+      "state": "NM",
+      "district": "03",
+      "public_dc_phone": "202-225-6190",
+      "bioguide": "L000273",
+      "contact_source": "https://clerk.house.gov/members/L000273",
+      "vote": "Nay"
+    }
+  ]
+}
