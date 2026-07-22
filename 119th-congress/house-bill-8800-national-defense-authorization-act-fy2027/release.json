@@ -1,17 +1,17 @@
 {
-  "id": "house-draft",
+  "id": "house-passed",
   "document_type": "Bill text",
-  "released_by": "House Armed Services Committee",
+  "released_by": "U.S. House of Representatives",
   "released_at": null,
-  "official_source_date": "2026-06-15",
+  "official_source_date": "2026-07-22",
   "release_time_precision": "date-only",
   "date_basis": "Print or dated release; exact public posting clock not established",
   "retrieved_at": "2026-12-11T22:15:34+00:00",
   "retrieved_by": "Git Congress Importer (Brigade)",
-  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8800rh/html/BILLS-119hr8800rh.htm",
-  "sha256": "d7556cb4bb10fe2096ef04ca30d8a34acf09b08f1101f6d74df84ddcbab18787",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8800eh/html/BILLS-119hr8800eh.htm",
+  "sha256": "3c9b36205ce1156d102cae4ce3eddab3f4f3326821a9352ff2fd2877f1a32423",
   "source_path": "119th-congress/house-bill-8800-national-defense-authorization-act-fy2027/official-source.html",
   "text_path": "119th-congress/house-bill-8800-national-defense-authorization-act-fy2027/bill-text.txt",
   "bill": "H.R. 8800",
-  "flock_record": "house-draft"
+  "flock_record": "house-passed"
 }
