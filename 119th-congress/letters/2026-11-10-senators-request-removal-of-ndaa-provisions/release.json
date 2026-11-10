@@ -1,0 +1,30 @@
+{
+  "id": "removal-letter",
+  "document_type": "Signed letter",
+  "released_by": "Office of Senator Chris Van Hollen",
+  "released_at": null,
+  "official_source_date": "2026-11-10",
+  "release_time_precision": "date-only",
+  "date_basis": "Print or dated release; exact public posting clock not established",
+  "retrieved_at": "2026-12-11T22:15:34+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "source_url": "https://www.vanhollen.senate.gov/imo/media/doc/leadership_ndaa_israel_provisions_letter.pdf",
+  "sha256": "6733495a1c0aeaf741fb893d30501a6035474ac277cbae90e91b17b5ac315e31",
+  "source_path": "119th-congress/letters/2026-11-10-senators-request-removal-of-ndaa-provisions/signed-letter.pdf",
+  "release_page": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-leads-push-for-senate-house-leadership-to-strip-provisions-in-ndaa-that-mandate-us-israel-defense-intelligence-cooperation",
+  "signed_by": [
+    "Chris Van Hollen (D–MD)",
+    "Patty Murray (D–WA)",
+    "Ron Wyden (D–OR)",
+    "Bernie Sanders (I–VT)",
+    "Jeff Merkley (D–OR)",
+    "Brian Schatz (D–HI)",
+    "Elizabeth Warren (D–MA)",
+    "Ed Markey (D–MA)",
+    "Tammy Duckworth (D–IL)",
+    "Tina Smith (D–MN)",
+    "Peter Welch (D–VT)",
+    "Andy Kim (D–NJ)"
+  ],
+  "flock_record": "removal-letter"
+}
