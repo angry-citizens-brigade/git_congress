@@ -1,0 +1,18 @@
+{
+  "id": "iran-withdrawal-house-introduced",
+  "document_type": "Concurrent resolution text",
+  "released_by": "U.S. House of Representatives",
+  "released_at": null,
+  "official_source_date": "2026-11-10",
+  "release_time_precision": "date-only",
+  "date_basis": "Official edition date; exact public posting clock not established",
+  "retrieved_at": "2026-12-11T22:56:31+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hconres126ih/html/BILLS-119hconres126ih.htm",
+  "sha256": "83a2e8d7c630eb83384eca871c3319ef9b8c6c904d3260958c9234bfa67b6344",
+  "source_path": "119th-congress/house-concurrent-resolution-126-iran-war-powers/official-source.html",
+  "text_path": "119th-congress/house-concurrent-resolution-126-iran-war-powers/resolution-text.txt",
+  "bill": "H.Con.Res. 126",
+  "flock_record": "iran-withdrawal-house-introduced",
+  "edition": "Introduced in House"
+}
