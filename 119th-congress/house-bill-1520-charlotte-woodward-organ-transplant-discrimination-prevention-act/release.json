@@ -1,17 +1,17 @@
 {
-  "id": "organ-house-passed",
+  "id": "organ-senate-passed",
   "document_type": "Bill text",
-  "released_by": "U.S. House of Representatives",
+  "released_by": "U.S. Senate",
   "released_at": null,
-  "official_source_date": "2025-06-23",
+  "official_source_date": "2026-11-19",
   "release_time_precision": "date-only",
   "date_basis": "Print or dated release; exact public posting clock not established",
   "retrieved_at": "2026-12-11T22:15:33+00:00",
   "retrieved_by": "Git Congress Importer (Brigade)",
-  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eh/html/BILLS-119hr1520eh.htm",
-  "sha256": "fa75e82a664f9c8288767a180c98f8d5e4ffaf7fbee66e2426dfabd72ece2f28",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eas/html/BILLS-119hr1520eas.htm",
+  "sha256": "8d815de5f0deea90478253729820a5da16f3c65983290e3b794f53e2dd6c4b64",
   "source_path": "119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act/official-source.html",
   "text_path": "119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act/bill-text.txt",
   "bill": "H.R. 1520",
-  "flock_record": "organ-house-passed"
+  "flock_record": "organ-senate-passed"
 }
