@@ -1,0 +1,18 @@
+{
+  "id": "fia-house-introduced",
+  "document_type": "Bill text",
+  "released_by": "U.S. House of Representatives",
+  "released_at": null,
+  "official_source_date": "2026-12-08",
+  "release_time_precision": "date-only",
+  "date_basis": "Official edition date; exact public posting clock not established",
+  "retrieved_at": "2026-12-11T22:56:32+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11245ih/html/BILLS-119hr11245ih.htm",
+  "sha256": "c4ebfd688196777dd8bba209401c517731590927cde3268208db6999590cd535",
+  "source_path": "119th-congress/house-bill-11245-foreign-intelligence-accountability-act/official-source.html",
+  "text_path": "119th-congress/house-bill-11245-foreign-intelligence-accountability-act/bill-text.txt",
+  "bill": "H.R. 11245",
+  "flock_record": "fia-house-introduced",
+  "edition": "Introduced in House"
+}
