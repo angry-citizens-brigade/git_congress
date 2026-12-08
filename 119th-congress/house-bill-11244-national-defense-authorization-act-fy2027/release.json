@@ -1,0 +1,20 @@
+{
+  "id": "ndaa-11244-published",
+  "document_type": "Bill text",
+  "released_by": "U.S. House of Representatives",
+  "released_at": null,
+  "official_source_date": "2026-12-08",
+  "release_time_precision": "date-only",
+  "date_basis": "GovInfo text encoding is date-only; House repository separately dates its PDF posting and update",
+  "retrieved_at": "2026-12-11T22:15:35+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+  "sha256": "0152092af2ab93d055c1fce7ee96d662d82b9eca40c3ea51597df6ff85ae88fd",
+  "source_path": "119th-congress/house-bill-11244-national-defense-authorization-act-fy2027/official-source.html",
+  "text_path": "119th-congress/house-bill-11244-national-defense-authorization-act-fy2027/bill-text.txt",
+  "bill": "H.R. 11244",
+  "flock_record": "ndaa-11244-published",
+  "house_release_listing": "https://docs.house.gov/floor/Default.aspx?date=2026-12-07",
+  "house_pdf_posted_at": "2026-12-08T18:31:00-05:00",
+  "house_pdf_updated_at": "2026-12-08T18:49:00-05:00"
+}
