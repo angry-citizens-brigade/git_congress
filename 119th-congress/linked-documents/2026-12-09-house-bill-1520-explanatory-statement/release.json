@@ -1,0 +1,21 @@
+{
+  "id": "organ-house-funding-explanatory-statement-2026-12-09",
+  "document_type": "House explanatory statement",
+  "released_by": "Rep. Tom Cole (R–OK-04), House Appropriations Chair",
+  "releasing_body_source": "https://appropriations.house.gov/about/membership",
+  "released_at": null,
+  "official_source_date": "2026-12-09",
+  "release_time_precision": "date-only",
+  "date_basis": "Date in the Congressional Record; public posting time not verified. Git author date uses noon UTC solely as a date placeholder.",
+  "retrieved_at": "2026-12-14T06:39:35.088413+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "source_url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6731.htm",
+  "sha256": "64292014e552c45b1c975dfdbe4fbf10953ab34cc5e188bf5c2c75d3eb6f83c8",
+  "source_path": "119th-congress/linked-documents/2026-12-09-house-bill-1520-explanatory-statement/official-source.html",
+  "text_path": "119th-congress/linked-documents/2026-12-09-house-bill-1520-explanatory-statement/statement-text.txt",
+  "comparison_sha256": "c80e83e30e604cf78736e9262550922b8ffba6413ec7d842a0d24a71993f41c6",
+  "bill": "H.R. 1520",
+  "related_release": "organ-house-funding-passed",
+  "extraction": "Complete preformatted GovInfo granule (Congressional Record pages H6731–H6810); decoded HTML entities and dropped only markup and line-end padding.",
+  "disposition_note": "Explanatory material submitted for H.Res. 1689, accompanying the House amendment to H.R. 1520. It is neither the bill text nor the enrolled print."
+}
