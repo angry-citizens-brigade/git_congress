@@ -1,0 +1,17 @@
+{
+  "id": "rules-report-119-926",
+  "document_type": "Committee report",
+  "released_by": "House Committee on Rules",
+  "released_at": null,
+  "official_source_date": "2026-12-09",
+  "release_time_precision": "date-only",
+  "date_basis": "Print or dated release; exact public posting clock not established",
+  "retrieved_at": "2026-12-11T22:15:33+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "source_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt926/html/CRPT-119hrpt926.htm",
+  "sha256": "eae84b98798108b8ea176ea3a77a39bd0ac263a2c67d78d421d9540b862b9b9b",
+  "source_path": "119th-congress/committee-reports/house-rules-report-119-926-defense-and-surveillance-debate-rules/official-source.html",
+  "committee_roster": "committee-roster-and-vote-433.json",
+  "rules_resolution": "H.Res. 1691",
+  "vote_record": "https://rules.house.gov/bill/119/NDAA-FY-27"
+}
