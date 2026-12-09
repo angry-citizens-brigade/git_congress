@@ -1,0 +1,26 @@
+{
+  "id": "ndaa-defense-surveillance-rule-reported",
+  "document_type": "House resolution text",
+  "released_by": "House Committee on Rules",
+  "released_at": null,
+  "official_source_date": "2026-12-09",
+  "release_time_precision": "date-only",
+  "date_basis": "Official edition date; exact public posting clock not established",
+  "retrieved_at": "2026-12-12T00:03:58+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1691rh/html/BILLS-119hres1691rh.htm",
+  "sha256": "da2f0ade7a09b58ad116e3829b6debbc7d9c51107d675f91eec1529711e08d30",
+  "source_path": "119th-congress/house-resolution-1691-defense-and-surveillance-floor-rule/official-source.html",
+  "text_path": "119th-congress/house-resolution-1691-defense-and-surveillance-floor-rule/resolution-text.txt",
+  "comparison_sha256": "cfa2aae3f814d9373d1af373cc0c4106222fc782bb541519e781fd0e416f6ae9",
+  "bill": "H.Res. 1691",
+  "flock_record": "ndaa-11244-rule-recommended",
+  "edition": "Reported in House",
+  "companion_report": "rules-report-119-926",
+  "committee_roster_source": {
+    "commit": "c4af03e9fa13e05915ddc50374277f60418ef147",
+    "path": "119th-congress/committee-reports/house-rules-report-119-926-defense-and-surveillance-debate-rules/committee-roster-and-vote-433.json"
+  },
+  "house_roll_call": "https://clerk.house.gov/Votes/2026351?Page=1",
+  "disposition_note": "Reported by Rules; the House rejected the rule on December 10. It did not combine the two bills."
+}
