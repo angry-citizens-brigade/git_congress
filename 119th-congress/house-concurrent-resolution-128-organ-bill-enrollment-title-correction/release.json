@@ -1,0 +1,22 @@
+{
+  "id": "organ-enrollment-correction-house-floor-printed",
+  "document_type": "Concurrent resolution text",
+  "released_by": "U.S. House of Representatives",
+  "released_at": null,
+  "official_source_date": "2026-12-10",
+  "release_time_precision": "date-only",
+  "date_basis": "Congressional Record issue date; exact public posting clock not established",
+  "retrieved_at": "2026-12-12T00:04:01+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "source_url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6849-2.htm",
+  "sha256": "52d0ab9205f214d1eef9dc5fedb2366ace17c51c84bb38de81c9496eb2d2cb83",
+  "source_path": "119th-congress/house-concurrent-resolution-128-organ-bill-enrollment-title-correction/congressional-record-2026-12-10-H6849-2.html",
+  "text_path": "119th-congress/house-concurrent-resolution-128-organ-bill-enrollment-title-correction/resolution-text.txt",
+  "comparison_sha256": "dbf958e4b396f136237dab40c5f32f2bd970facdbc127f9529509dee84e84031",
+  "bill": "H.Con.Res. 128",
+  "flock_record": "organ-house-enrollment-correction",
+  "edition": "Text printed during House floor consideration (Congressional Record)",
+  "extraction": "Extract the single complete resolution following the Clerk’s reading; remove pagination markers and trailing presentation whitespace. The archived HTML contains the entire official granule.",
+  "house_action": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/pdf/CREC-2026-12-10-dailydigest.pdf#page=3",
+  "disposition_note": "House agreed without objection. Its sole operative instruction would change the title of H.R. 1520 at enrollment; it does not change appropriations wording or establish Senate agreement or completed enrollment."
+}
