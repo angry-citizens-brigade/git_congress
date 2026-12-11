@@ -225,7 +225,22 @@
     ],
     "flock_record": "removal-letter",
     "branch": "119th-congress/linked-documents",
-    "commit": "24323f3388f5c7b59a18c960f8234a7d86cb3453"
+    "commit": "24323f3388f5c7b59a18c960f8234a7d86cb3453",
+    "text_path": "119th-congress/letters/2026-11-10-senators-request-removal-of-ndaa-provisions/letter-text.txt",
+    "text_extraction": {
+      "method": "macOS PDFKit text layer",
+      "normalization": "UTF-8/LF; strip trailing whitespace; blank line between pages",
+      "page_count": 4,
+      "page_character_counts": [
+        2205,
+        3586,
+        416,
+        44
+      ],
+      "sha256": "55f23f4bf4a916654e5955efa06958c4d4c618cb3ccf79c91040aafc211967e9",
+      "limitations": "PDF text-layer reading order; address and signature columns should be checked against the original PDF. Signature images are not transcribed."
+    },
+    "comparison_commit": "34d6a2ec7614b0ee42a1620a2c0cf25df647f7fe"
   },
   {
     "id": "rules-report-119-926",
