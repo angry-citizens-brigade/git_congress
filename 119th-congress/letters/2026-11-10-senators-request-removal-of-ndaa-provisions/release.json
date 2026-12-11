@@ -26,5 +26,19 @@
     "Peter Welch (D–VT)",
     "Andy Kim (D–NJ)"
   ],
-  "flock_record": "removal-letter"
+  "flock_record": "removal-letter",
+  "text_path": "119th-congress/letters/2026-11-10-senators-request-removal-of-ndaa-provisions/letter-text.txt",
+  "text_extraction": {
+    "method": "macOS PDFKit text layer",
+    "normalization": "UTF-8/LF; strip trailing whitespace; blank line between pages",
+    "page_count": 4,
+    "page_character_counts": [
+      2205,
+      3586,
+      416,
+      44
+    ],
+    "sha256": "55f23f4bf4a916654e5955efa06958c4d4c618cb3ccf79c91040aafc211967e9",
+    "limitations": "PDF text-layer reading order; address and signature columns should be checked against the original PDF. Signature images are not transcribed."
+  }
 }
