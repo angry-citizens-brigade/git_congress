@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "from": "organ-senate-passed",
+    "from_section": "Senate organ-transplant amendment",
+    "to": "organ-house-funding-passed",
+    "to_section": "Division G §§101–105",
+    "relationship": "Compare text in a new version of the same bill"
+  },
+  {
+    "from": "house-passed",
+    "from_section": "§219, U.S.–Israel Defense Technology Cooperation Initiative",
+    "to": "ndaa-11244-published",
+    "to_section": "Title II and related cooperation sections",
+    "relationship": "Earlier initiative omitted; not proof of who removed it"
+  },
+  {
+    "from": "intel-bill",
+    "from_section": "§621",
+    "to": "ndaa-11244-published",
+    "to_section": "Division F §6612",
+    "relationship": "Compare related wording and changed scope; not a Git merge"
+  },
+  {
+    "from": "intel-bill",
+    "from_section": "§622",
+    "to": "ndaa-11244-published",
+    "to_section": "Division F",
+    "relationship": "Compare omitted expansion language; do not treat section numbering as lineage"
+  },
+  {
+    "from": "removal-letter",
+    "from_section": "Request to exclude §219",
+    "to": "house-passed",
+    "to_section": "§219",
+    "relationship": "Requests omission; not a text edit"
+  },
+  {
+    "from": "removal-letter",
+    "from_section": "Request to exclude §1217",
+    "to": "senate-bill",
+    "to_section": "§1217",
+    "relationship": "Requests omission; not a text edit"
+  }
+]
