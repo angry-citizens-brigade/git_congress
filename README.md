@@ -15,3 +15,7 @@ A Git author marked **[mirror]** identifies the entity that released the mirrore
 The catalog distinguishes an official release timestamp from a dated official edition with no published clock time. Git requires a time: for date-only editions the author date uses 12:00 UTC as a technical placeholder, not evidence of release at noon. Flock should render the explicit date/precision fields. Retrieved at/by records the completed fetch, not the release.
 
 Clerical corrections are additive and point back to the prior record. Corrected official text gets a new release record.
+
+## Compare PDF releases as text
+
+The untouched PDF and its SHA-256 are the evidence. Compare and blame the UTF-8 text companion, never the PDF bytes. Open a PDF release’s `text_path` at `comparison_commit` in the catalog; the official source remains pinned at `commit`. See [extraction and review rules](docs/pilot.md#pdf-releases).
