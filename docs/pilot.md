@@ -4,7 +4,7 @@ Tracks the Charlotte Woodward Organ Transplant Discrimination Prevention Act (H.
 
 The three tracks share a catalog, not invented Git ancestry. Normalized official text lives at a stable path on each bill branch. The raw source and its SHA-256 checksum are preserved with each version. Letters and committee reports are linked evidence, not changes to a bill's wording. A source that records an adoption is not by itself a verified text patch; no amendment merge is synthesized in this first pass. The separate FISA bill (H.R. 11245) is referenced by the Rules report but is not imported as if stitched into the defense draft.
 
-Full bill texts are retained; only navigation wrappers and HTML formatting are removed from the reading copy. Check the raw source if spacing, pagination, or the exact official formatting matters. Dates and source identifiers must be checked before release, and no app deployment is part of this private pilot.
+Full bill texts are retained; only navigation wrappers and HTML formatting are removed from the reading copy. Check the raw source if spacing, pagination, or the exact official formatting matters. Dates and source identifiers must be checked before release, and no Flock deployment is part of this public pilot.
 
 ## PDF releases
 

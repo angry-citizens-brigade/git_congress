@@ -8,7 +8,7 @@ It didn’t vanish. The House rewrite of the **Charlotte Woodward Organ Transpla
 
 ## What you’re looking at
 
-**Git Congress is the paper trail. [Flock Congress](https://flock-congress.pages.dev/) is the map.** Flock shows a bill’s procedural steps. This repository preserves what a particular version actually said. You don’t need Flock or prior Git experience for the walkthrough. This is a **private pilot**: sign into GitHub with an account that has access. The official source links are public. The examples are read-only; you won’t need to edit, commit, or push.
+**Git Congress is the paper trail. [Flock Congress](https://flock-congress.pages.dev/) is the map.** Flock shows a bill’s procedural steps. This repository preserves what a particular version actually said. You don’t need Flock or prior Git experience for the walkthrough. This is a **public pilot**: you can browse the repository and open its official sources without a GitHub account. The examples are read-only; you won’t need to edit, commit, or push.
 
 | Where | What’s there |
 | --- | --- |
