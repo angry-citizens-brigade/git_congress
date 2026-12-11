@@ -20,6 +20,8 @@ It didn’t vanish. The House rewrite of the **Charlotte Woodward Organ Transpla
 
 ## Set up once
 
+**New to GitHub?** Start with [GitHub’s short beginner video on cloning and branches](https://www.youtube.com/watch?v=g2XjJhrGGg4&t=16s). For this walkthrough, you only need the cloning part. You won’t be posting changes.
+
 **GitHub Desktop:** Choose **File → Clone Repository → URL**, paste `https://github.com/angry-citizens-brigade/git_congress`, and clone. In **Current Branch**, search for `house-bill-1520-charlotte` and select the matching branch under `119th-congress/`. Open **History**, not **Changes**. [GitHub Desktop: cloning](https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-and-forking-repositories-from-github-desktop) · [Viewing branch history](https://docs.github.com/en/desktop/making-changes-in-a-branch/viewing-the-branch-history-in-github-desktop).
 
 **Terminal:** From a folder where you want the local copy, run the first two lines. If you’ve already cloned in Desktop, open its repository folder in Terminal and skip those two lines. The third line gives the long file path a short nickname, `$bill`, for the rest of this session.
