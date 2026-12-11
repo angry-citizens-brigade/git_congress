@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 475" role="img" aria-labelledby="title desc">
+  <title id="title">One funding rewrite, three ways to discover the same text</title>
+  <desc id="desc">First open the House funding rewrite. Then compare Senate section 4 with House section 104. Finally trace the heading to the rewrite and the body to the Senate amendment and introduced House bill.</desc>
+  <rect width="800" height="475" rx="24" fill="#101e34"/>
+  <g font-family="system-ui, sans-serif" fill="#f6f9ff">
+    <text x="34" y="46" font-size="25" font-weight="700">What happened to the organ-transplant text?</text>
+    <g fill="#1b2c47">
+      <rect x="24" y="68" width="752" height="97" rx="12"/>
+      <rect x="24" y="177" width="752" height="128" rx="12"/>
+      <rect x="24" y="317" width="752" height="133" rx="12"/>
+    </g>
+    <g font-size="15" font-weight="700" fill="#a9d9ff">
+      <text x="42" y="94">01 / OPEN THE SNAPSHOT</text>
+      <text x="42" y="203">02 / COMPARE TWO VERSIONS</text>
+      <text x="42" y="343">03 / TRACE INDIVIDUAL LINES</text>
+    </g>
+    <text x="42" y="128" font-size="22" font-weight="650">House funding rewrite</text>
+    <text x="295" y="128" font-size="21" fill="#a9d9ff">→</text>
+    <text x="331" y="128" font-size="22" font-weight="650">Division G: organ transplants</text>
+    <text x="42" y="149" font-size="14" fill="#cedbf1">One published version, one saved checkpoint.</text>
+    <rect x="42" y="219" width="305" height="65" rx="8" fill="#283c5a"/>
+    <rect x="442" y="219" width="314" height="65" rx="8" fill="#283c5a"/>
+    <text x="57" y="246" font-size="20" font-weight="650">Senate §4</text>
+    <text x="57" y="270" font-size="14">Nov. 19 · transplant amendment</text>
+    <text x="355" y="257" font-size="20" fill="#ffd59b">→</text>
+    <text x="384" y="257" font-size="13" fill="#ffd59b">moved</text>
+    <text x="457" y="246" font-size="20" font-weight="650">House §104</text>
+    <text x="457" y="270" font-size="14">Dec. 9 · Division G of funding rewrite</text>
+    <g font-size="16">
+      <text x="42" y="376" fill="#ffd59b">4276 · Heading</text><text x="285" y="376">December House rewrite</text>
+      <text x="42" y="402" fill="#a9d9ff">4278–4283 · Body</text><text x="285" y="402">November Senate amendment</text>
+      <text x="42" y="428" fill="#bbebc7">4284 · Next body line</text><text x="285" y="428">Introduced House bill</text>
+    </g>
+  </g>
+</svg>
