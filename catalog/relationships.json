@@ -103,5 +103,12 @@
     "to": "house-passed",
     "to_section": "House-passed text",
     "relationship": "Adopted rule governing consideration of the FY2027 defense bill; it deems the substitute in Rules Committee Print 119-33 adopted and permits specified additional amendments. Neither this rule nor its adoption is final passage of the defense bill."
+  },
+  {
+    "from": "organ-house-funding-passed",
+    "from_section": "Division A §101(3)",
+    "to": "continuing-appropriations-and-extensions-act-2027-public-law-119-103",
+    "to_section": "Division A §157(a)–(b)",
+    "relationship": "Explicit proposed statutory amendment: replaces December 11, 2026 with March 19, 2027 in both subsections. The earlier law concerns the May 29 Federal Financial Assistance proposal or a substantially similar rule. This link describes the House text, not enactment or copied wording."
   }
 ]

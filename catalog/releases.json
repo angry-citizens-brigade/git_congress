@@ -600,5 +600,26 @@
     "disposition_note": "Adopted rule governing consideration of the FY2027 defense bill; it deems the substitute in Rules Committee Print 119-33 adopted and permits specified additional amendments. Neither this rule nor its adoption is final passage of the defense bill.",
     "branch": "119th-congress/house-resolution-1438-defense-bill-floor-rule",
     "commit": "dda9784f2e2e346f7da124b13571ff8b1d9f6975"
+  },
+  {
+    "id": "continuing-appropriations-and-extensions-act-2027-public-law-119-103",
+    "document_type": "Public law preserved as linked evidence",
+    "bill": "H.R. 6500",
+    "edition": "Public Law 119-103",
+    "released_by": "U.S. Government Publishing Office",
+    "released_at": null,
+    "official_source_date": "2026-09-02",
+    "release_time_precision": "date-only",
+    "date_basis": "Approval date printed on the public law; exact public posting date and time are not established. Git author date uses the disclosed noon UTC placeholder.",
+    "retrieved_at": "2026-12-12T05:57:54+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "source_url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm",
+    "sha256": "ee98f0c04a22647ba352dd0fd75ee033b46bf04df470b9d5f044570f3e8a8436",
+    "source_path": "119th-congress/linked-documents/public-law-119-103-continuing-appropriations-and-extensions-act-2027/PLAW-119publ103.html",
+    "text_path": "119th-congress/linked-documents/public-law-119-103-continuing-appropriations-and-extensions-act-2027/public-law-text.txt",
+    "comparison_sha256": "62bdba02260480d0b277f5db2d53113f5ad3c9542cad1126c2e2f8ef7d49b915",
+    "extraction": "Decode the GPO HTML preformatted text; retain official wording and line order.",
+    "branch": "119th-congress/linked-documents",
+    "commit": "779b76b775f5f485d2e46fc5e6252758cfb8623e"
   }
 ]
