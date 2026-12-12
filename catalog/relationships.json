@@ -61,5 +61,12 @@
     "to": "organ-house-funding-passed",
     "to_section": "Enrolling title of H.R. 1520",
     "relationship": "House-agreed concurrent resolution directs a title-only correction upon enrollment; not a new funding bill version or final enrollment"
+  },
+  {
+    "from": "ukraine-house-passed",
+    "from_section": "Operative text passed by the House",
+    "to": "ukraine-senate-calendar-print",
+    "to_section": "Operative text placed on the Senate calendar",
+    "relationship": "Same operative wording; a separate official print, not Senate passage or a text change."
   }
 ]

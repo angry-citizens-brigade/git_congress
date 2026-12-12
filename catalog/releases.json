@@ -460,5 +460,32 @@
     "disposition_note": "House agreed without objection. Its sole operative instruction would change the title of H.R. 1520 at enrollment; it does not change appropriations wording or establish Senate agreement or completed enrollment.",
     "branch": "119th-congress/house-concurrent-resolution-128-organ-bill-enrollment-title-correction",
     "commit": "04e6524dd168874d4a9c61d14d89b1f3989404d7"
+  },
+  {
+    "id": "ukraine-senate-calendar-print",
+    "document_type": "Bill text",
+    "released_by": "U.S. Senate",
+    "released_at": null,
+    "official_source_date": "2026-07-20",
+    "release_time_precision": "date-only",
+    "date_basis": "Date of Senate calendar print in GovInfo; exact first public posting time not established",
+    "retrieved_at": "2026-12-12T01:06:02+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2913pcs/html/BILLS-119hr2913pcs.htm",
+    "sha256": "b2e3807d8b03e16b1b4b06829dc95f1ea63d4ba9c81171fd23ec3973688ffe22",
+    "source_path": "119th-congress/house-bill-2913-ukraine-support-act/official-source.html",
+    "text_path": "119th-congress/house-bill-2913-ukraine-support-act/bill-text.txt",
+    "bill": "H.R. 2913",
+    "edition": "Placed on Calendar Senate (PCS)",
+    "comparison_sha256": "3286c33405303b14acf110bf15054fde91a8ac6768e97bafe45b399041239b6c",
+    "comparison_note": "All 18,696 operative tokens, including punctuation, match the engrossed House edition after whitespace tokenization. This print adds Senate calendar information, not a Senate passage vote or change in operative wording.",
+    "source_date_discrepancy": {
+      "calendar_print_lists_first_reading": "2026-06-16",
+      "official_action_registry_lists_first_reading": "2026-07-16",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2913.xml",
+      "treatment": "Preserve print verbatim; both sources agree on July 20 second reading and calendar placement."
+    },
+    "branch": "119th-congress/house-bill-2913-ukraine-support-act",
+    "commit": "1a4ffaf92cda49d37f6d3db2ae6ca39547989ca4"
   }
 ]
