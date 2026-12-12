@@ -68,5 +68,19 @@
     "to": "ukraine-senate-calendar-print",
     "to_section": "Operative text placed on the Senate calendar",
     "relationship": "Same operative wording; a separate official print, not Senate passage or a text change."
+  },
+  {
+    "from_section": "Full amendment proposal",
+    "to": "senate-bill",
+    "to_section": "Published Senate defense bill",
+    "relationship": "Proposal submitted to this bill; not an adopted amendment or new live bill snapshot.",
+    "from": "ndaa-senate-amendment-6574-proposed"
+  },
+  {
+    "from_section": "Proposed text, including §618",
+    "to": "senate-bill",
+    "to_section": "Published Senate defense bill",
+    "relationship": "Proposal submitted to this bill; not an adopted amendment or new live bill snapshot.",
+    "from": "ndaa-senate-amendment-6691-proposed"
   }
 ]
