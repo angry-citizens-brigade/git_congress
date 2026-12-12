@@ -621,5 +621,58 @@
     "extraction": "Decode the GPO HTML preformatted text; retain official wording and line order.",
     "branch": "119th-congress/linked-documents",
     "commit": "779b76b775f5f485d2e46fc5e6252758cfb8623e"
+  },
+  {
+    "id": "rules-report-119-718",
+    "document_type": "House Rules Committee report",
+    "bill": "H.Rept. 119-718",
+    "edition": "Printed committee report",
+    "released_by": "House Committee on Rules",
+    "released_at": null,
+    "official_source_date": "2026-06-30",
+    "release_time_precision": "date-only",
+    "date_basis": "House print date; exact public posting clock not established",
+    "retrieved_at": "2026-12-12T07:04:41+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "source_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt718/html/CRPT-119hrpt718.htm",
+    "source_path": "119th-congress/committee-reports/house-rules-report-119-718-first-defense-floor-rule/official-source.html",
+    "text_path": "119th-congress/committee-reports/house-rules-report-119-718-first-defense-floor-rule/report-text.txt",
+    "sha256": "c11f6ff93f2273cbbcd36a9f85a2c0e20f1d9d9a4c433c3f242c391fe304b505",
+    "comparison_sha256": "9d1ea19987de412df86402e8426466cd53712ee729fd006db765ab4c98fd0711",
+    "branch": "119th-congress/house-resolution-1398-first-defense-floor-rule",
+    "commit": "484b25de5740cdaa6635c0e7f5313d192bb36526",
+    "committee_roster_source": {
+      "commit": "484b25de5740cdaa6635c0e7f5313d192bb36526",
+      "path": "119th-congress/committee-reports/house-rules-report-119-718-first-defense-floor-rule/committee-roster-and-vote-384.json"
+    }
+  },
+  {
+    "id": "ndaa-first-floor-rule-reported-1398",
+    "document_type": "House resolution text",
+    "bill": "H.Res. 1398",
+    "edition": "Reported in House",
+    "released_by": "House Committee on Rules",
+    "released_at": null,
+    "official_source_date": "2026-06-30",
+    "release_time_precision": "date-only",
+    "date_basis": "House print date; exact public posting clock not established",
+    "retrieved_at": "2026-12-12T07:04:02+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1398rh/html/BILLS-119hres1398rh.htm",
+    "source_path": "119th-congress/house-resolution-1398-first-defense-floor-rule/official-source.html",
+    "text_path": "119th-congress/house-resolution-1398-first-defense-floor-rule/resolution-text.txt",
+    "sha256": "bf435311bccbe15b322c84aea4c775efc4d7eb85b24c0c9e93bb7589df0338a7",
+    "comparison_sha256": "41335900d3dc972064b3015e85c48b711050e5c0a13a0c7cb29f1c7df70b5870",
+    "branch": "119th-congress/house-resolution-1398-first-defense-floor-rule",
+    "commit": "0909210f1a2f7c9d6eecdd84ae8b940d157642b4",
+    "committee_roster_source": {
+      "commit": "484b25de5740cdaa6635c0e7f5313d192bb36526",
+      "path": "119th-congress/committee-reports/house-rules-report-119-718-first-defense-floor-rule/committee-roster-and-vote-384.json"
+    },
+    "companion_report": "rules-report-119-718",
+    "house_roll_call": "https://clerk.house.gov/Votes/2026231",
+    "disposition_note": "House rejected the rule 198–224 on June 30. No substitute or attachment took effect under this rule. Reconsideration proceedings were vacated July 13.",
+    "procedural_evidence_path": "catalog/procedural-evidence/2026-06-30-house-roll-call-231.xml",
+    "procedural_evidence_sha256": "2616b190228e19c61f1e997f78b4005a720e24d186ab5b90763d9c4e81b8c184"
   }
 ]
