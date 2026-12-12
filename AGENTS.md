@@ -21,3 +21,5 @@ These rules apply to work in Git Congress. Git Congress is the paper trail; Floc
 
 - Validate catalog IDs, referenced commits and paths, raw and comparison checksums, and any section anchors. Run the README commands after changes to a walkthrough. Keep examples read-only, label diagrams as diagrams, and distinguish official records from mirror interpretation.
 - Use human-readable namespaces in prose: full name first, then code in parentheses. Keep Flock node titles and edge labels exact when referring to the board. Do not deploy or change the board from this repo without approval.
+
+Make no mistake.
