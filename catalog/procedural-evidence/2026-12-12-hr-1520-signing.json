@@ -1,0 +1,19 @@
+[
+  {
+    "date": "2026-12-12",
+    "date_precision": "date-only",
+    "bill": "H.R. 1520",
+    "measure": "Charlotte Woodward Organ Transplant Discrimination Prevention Act (H.R. 1520):: House government funding rewrite",
+    "related_release": "organ-house-funding-passed",
+    "evidence_release": "organ-house-funding-white-house-signing-notice-2026-12-12",
+    "evidence_commit": "47bcfe2567d9d034973b7ac03063457a02116f2b",
+    "source_url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+    "source_path": "119th-congress/linked-documents/2026-12-12-house-bill-1520-white-house-signing-notice/official-source.html",
+    "sha256": "ee0ce1bf61762315a7580dbcf3a658fd3e20a0accb521bd4d2329836b15d8742",
+    "source_published_at": "2026-12-12T17:51:38+00:00",
+    "retrieved_at": "2026-12-12T19:45:50+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "action": "Signed into law.",
+    "note": "Announcement of enactment, not the enrolled bill. Signing time, enrolled text, and public law number were not verified."
+  }
+]

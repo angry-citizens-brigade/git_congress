@@ -803,5 +803,29 @@
       "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eh/xml/BILLS-119hr1520eh.xml"
     ],
     "commit": "d8851254c32c050d071bf853325086a0217d6de9"
+  },
+  {
+    "id": "organ-house-funding-white-house-signing-notice-2026-12-12",
+    "document_type": "White House signing notice",
+    "released_by": "The White House",
+    "released_at": "2026-12-12T17:51:38+00:00",
+    "official_source_date": "2026-12-12",
+    "release_time_precision": "timestamp",
+    "date_basis": "The notice’s article publication metadata and displayed local timestamp agree. The signing itself is date-only.",
+    "retrieved_at": "2026-12-12T19:45:50+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "source_url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+    "sha256": "ee0ce1bf61762315a7580dbcf3a658fd3e20a0accb521bd4d2329836b15d8742",
+    "source_path": "119th-congress/linked-documents/2026-12-12-house-bill-1520-white-house-signing-notice/official-source.html",
+    "text_path": "119th-congress/linked-documents/2026-12-12-house-bill-1520-white-house-signing-notice/notice-text.txt",
+    "comparison_sha256": "2ec02f1aea92f46044448c6b414d8e7059ef4add3687cdb03338c1b333eecc55",
+    "bill": "H.R. 1520",
+    "related_release": "organ-house-funding-passed",
+    "signed_date": "2026-12-12",
+    "signing_date_precision": "date-only",
+    "extraction": "Extract the two visible announcement paragraphs, decode HTML entities, and normalize whitespace.",
+    "disposition_note": "Announcement of enactment, not the enrolled bill. Signing time, enrolled text, and public law number were not verified.",
+    "branch": "119th-congress/linked-documents",
+    "commit": "47bcfe2567d9d034973b7ac03063457a02116f2b"
   }
 ]
