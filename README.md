@@ -24,7 +24,7 @@ Just browsing on GitHub? You don’t need to install anything. [Skip to the walk
 
 **New to GitHub?** Start with [GitHub’s short beginner video on cloning and branches](https://www.youtube.com/watch?v=g2XjJhrGGg4&t=16s). For this walkthrough, you only need the cloning part. You won’t be posting changes.
 
-**GitHub Desktop:** [Download GitHub Desktop](https://github.com/apps/desktop) if you don’t have it. Then choose **File → Clone Repository → URL**, paste `https://github.com/angry-citizens-brigade/git_congress`, and clone. Click the **Current Branch** tab. Then search for `house-bill-1520-charlotte` and select the matching branch under `119th-congress/`. On the left-hand side of the window, click the **History** subtab, not **Changes**. [GitHub Desktop: cloning](https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-and-forking-repositories-from-github-desktop) · [Viewing branch history](https://docs.github.com/en/desktop/making-changes-in-a-branch/viewing-the-branch-history-in-github-desktop).
+**GitHub Desktop:** [Download GitHub Desktop](https://github.com/apps/desktop) if you don’t have it. Then choose **File → Clone Repository → URL**, paste `https://github.com/angry-citizens-brigade/git_congress`, and clone. Click the **Current Branch** tab. Then search for `house-bill-1520-charlotte` and select the matching branch under `119th-congress/`. On the left-hand side of the window, click the **History** subtab, not **Changes**.
 
 **Terminal:** From a folder where you want the local copy, run the first two lines. If you’ve already cloned in Desktop, open its repository folder in Terminal and skip those two lines. The third line gives the long file path a short nickname, `$bill`, for the rest of this session.
 
@@ -46,9 +46,8 @@ bill='119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrim
 
 1. After you click **History**, the left sidebar lists the branch’s saved versions (commits). Click **House funding rewrite including Division G**.
 2. To the right of the history list, click **`bill-text.txt`** in the list of changed files. The reading pane shows the lines this version added or removed. This is the change view, not the whole bill.
-3. To read the full version, [open the Division G heading in that same saved file](https://github.com/angry-citizens-brigade/git_congress/blob/7fdb8d54935d0cd7d1eba05e70d2d340dcca2467/119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act/bill-text.txt#L4209-L4215). Then [jump to Section 104, “Prohibition of Discrimination”](https://github.com/angry-citizens-brigade/git_congress/blob/7fdb8d54935d0cd7d1eba05e70d2d340dcca2467/119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act/bill-text.txt#L4276-L4283). The heading tells you where the transplant provisions landed; Section 104 shows the actual protections.
-
-**Browser only?** Start at step 3. You don’t need GitHub Desktop to open the saved text.
+3. Click inside the right-hand change pane. Press **⌘F** on Mac or **Ctrl+F** on Windows (or use **Edit → Find**). Type `DIVISION G--CHARLOTTE WOODWARD` with two hyphens. Look for the added line marked **+**, with **4209** in the new-version line-number column. The heading wraps onto the next line. That’s where the House put the organ-transplant provisions, not where those provisions were first introduced.
+4. In the same pane, search for `SEC. 104. PROHIBITION OF DISCRIMINATION.` and look for the added **+** line at **4276**. Read the lines below it to see the protection itself. If Find lands in the table of contents, move to the next match until the line number matches.
 
 - **Terminal:** View the first lines of the saved version’s Section 104. `git show COMMIT:PATH` is like opening a file from a saved checkpoint, without switching branches.
 
@@ -62,7 +61,7 @@ git --no-pager show "7fdb8d5:$bill" | sed -n '4276,4283p'
 
 **Question:** Did the House add an entirely different transplant policy, or give earlier text a new home?
 
-- **Desktop:** Select **Senate-passed organ-transplant amendment** first. Then select **House funding rewrite including Division G** and click `bill-text.txt` to view the House commit’s patch against its parent, the Senate snapshot. For exact locations, open [Senate §4](https://github.com/angry-citizens-brigade/git_congress/blob/3071809024e85ae074f5b2ab42cb961faeecdd55/119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act/bill-text.txt#L94-L101) and [House Division G §104](https://github.com/angry-citizens-brigade/git_congress/blob/7fdb8d54935d0cd7d1eba05e70d2d340dcca2467/119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act/bill-text.txt#L4276-L4283) side by side.
+- **Desktop:** Select **House funding rewrite including Division G** in **History**, then click `bill-text.txt`. This compares the House rewrite with its parent, the Senate snapshot. Find `SEC. 104. PROHIBITION OF DISCRIMINATION.` in the right-hand pane and look at what the commit added under Division G.
 - **Terminal:** `git diff BEFORE AFTER -- PATH` compares two checkpoints. For a quick read, compare the same eight lines from each.
 
 ```sh
@@ -101,3 +100,7 @@ git --no-pager blame -M -L 4276,4284 7fdb8d5 -- "$bill"
 5. **Correct the record without moving old links.** Append a correction pointing to the prior commit and stable release ID. A corrected official edition is a new release; a repaired extraction is a mirror correction.
 
 See the [pilot notes](docs/pilot.md) for coverage and the [repository rules for agents](AGENTS.md) before contributing.
+
+## Browser-only reference
+
+No install is needed for these links. Open the [House Division G heading](https://github.com/angry-citizens-brigade/git_congress/blob/7fdb8d54935d0cd7d1eba05e70d2d340dcca2467/119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act/bill-text.txt#L4209-L4215) or [House Division G, Section 104](https://github.com/angry-citizens-brigade/git_congress/blob/7fdb8d54935d0cd7d1eba05e70d2d340dcca2467/119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act/bill-text.txt#L4276-L4283). For a side-by-side check, open [Senate Section 4](https://github.com/angry-citizens-brigade/git_congress/blob/3071809024e85ae074f5b2ab42cb961faeecdd55/119th-congress/house-bill-1520-charlotte-woodward-organ-transplant-discrimination-prevention-act/bill-text.txt#L94-L101) in another tab.
