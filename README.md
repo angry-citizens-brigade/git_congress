@@ -4,7 +4,7 @@
 
 It didn’t vanish. The House rewrite of the **Charlotte Woodward Organ Transplant Discrimination Prevention Act (H.R. 1520)** put the transplant provisions in **Division G**. Below, you’ll find them, compare the two versions, then trace a sentence back to an earlier release. Same bill number, different text. That’s why this repository exists.
 
-[**Start the walkthrough**](#one-bill-three-ways-to-read-it) · [**Browse the evidence**](catalog/releases.json) · [**See how we mirror Congress**](#how-the-paper-trail-is-built)
+[**Start the walkthrough**](#set-up-once) · [**Browse the evidence**](catalog/releases.json) · [**See how we mirror Congress**](#how-the-paper-trail-is-built)
 
 ## What you’re looking at
 
@@ -20,9 +20,11 @@ It didn’t vanish. The House rewrite of the **Charlotte Woodward Organ Transpla
 
 ## Set up once
 
+Just browsing on GitHub? You don’t need to install anything. [Skip to the walkthrough](#one-bill-three-ways-to-read-it).
+
 **New to GitHub?** Start with [GitHub’s short beginner video on cloning and branches](https://www.youtube.com/watch?v=g2XjJhrGGg4&t=16s). For this walkthrough, you only need the cloning part. You won’t be posting changes.
 
-**GitHub Desktop:** Choose **File → Clone Repository → URL**, paste `https://github.com/angry-citizens-brigade/git_congress`, and clone. In **Current Branch**, search for `house-bill-1520-charlotte` and select the matching branch under `119th-congress/`. Open **History**, not **Changes**. [GitHub Desktop: cloning](https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-and-forking-repositories-from-github-desktop) · [Viewing branch history](https://docs.github.com/en/desktop/making-changes-in-a-branch/viewing-the-branch-history-in-github-desktop).
+**GitHub Desktop:** [Download GitHub Desktop](https://github.com/apps/desktop) if you don’t have it. Then choose **File → Clone Repository → URL**, paste `https://github.com/angry-citizens-brigade/git_congress`, and clone. In **Current Branch**, search for `house-bill-1520-charlotte` and select the matching branch under `119th-congress/`. Open **History**, not **Changes**. [GitHub Desktop: cloning](https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-and-forking-repositories-from-github-desktop) · [Viewing branch history](https://docs.github.com/en/desktop/making-changes-in-a-branch/viewing-the-branch-history-in-github-desktop).
 
 **Terminal:** From a folder where you want the local copy, run the first two lines. If you’ve already cloned in Desktop, open its repository folder in Terminal and skip those two lines. The third line gives the long file path a short nickname, `$bill`, for the rest of this session.
 
