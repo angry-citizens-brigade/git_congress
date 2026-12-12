@@ -1,0 +1,44 @@
+[
+  {
+    "date": "2026-12-11",
+    "date_precision": "date-only",
+    "bill": "H.R. 1520",
+    "measure": "Charlotte Woodward Organ Transplant Discrimination Prevention Act (H.R. 1520):: House government funding rewrite",
+    "related_release": "organ-house-funding-passed",
+    "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1520.xml",
+    "source_path": "catalog/procedural-evidence/2026-12-12-hr1520-govinfo-status.xml",
+    "sha256": "5d61072fcb8ccaad8ebf97b713c1b491aa5318b0dac9a80f179ac97592272c97",
+    "retrieved_at": "2026-12-12T13:00:03+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "action": "Presented to President.",
+    "note": "Presentation is not a signature, enactment, or publication of the enrolled text."
+  },
+  {
+    "date": "2026-12-11",
+    "date_precision": "date-only",
+    "bill": "H.Con.Res. 128",
+    "measure": "Organ bill enrollment title correction (H.Con.Res. 128)",
+    "related_release": "organ-enrollment-correction-house-engrossed",
+    "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hconres/BILLSTATUS-119hconres128.xml",
+    "source_path": "catalog/procedural-evidence/2026-12-12-hconres128-govinfo-status.xml",
+    "sha256": "353e95b242494910cff153fab3a53d70a8a52d7f24d0bd490734f7cae548f0db",
+    "retrieved_at": "2026-12-12T13:00:03+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "action": "Resolution agreed to in Senate without amendment by Unanimous Consent.",
+    "note": "The separate concurrent resolution directs a title correction, not a change to funding language."
+  },
+  {
+    "date": "2026-12-11",
+    "date_precision": "date-only",
+    "bill": "H.Con.Res. 126",
+    "measure": "Iran War Powers withdrawal resolution (H.Con.Res. 126)",
+    "related_release": "iran-withdrawal-house-engrossed",
+    "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hconres/BILLSTATUS-119hconres126.xml",
+    "source_path": "catalog/procedural-evidence/2026-12-12-hconres126-govinfo-status.xml",
+    "sha256": "75cf9dd10fc2bd49212839080a55fd92a039d141df8fe1b8016e903e43937594",
+    "retrieved_at": "2026-12-12T13:00:03+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "action": "Received in the Senate and referred to the Committee on Foreign Relations.",
+    "note": "Referral is not Senate approval or a vote on the separate Iran funding cutoff."
+  }
+]
