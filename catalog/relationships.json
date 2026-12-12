@@ -89,5 +89,19 @@
     "to": "legislative-branch-agencies-house-engrossed-10204",
     "to_section": "September 14, 2026 House-engrossed edition, entire bill",
     "relationship": "Express incorporation by reference and direction to print the bill in an appendix after approval if enacted; not pasted text, proof of enactment, or Git ancestry."
+  },
+  {
+    "from": "house-floor-rule-1689-engrossed",
+    "from_section": "Clause (2) and its appended House amendment",
+    "to": "organ-house-funding-passed",
+    "to_section": "House-passed text",
+    "relationship": "House adopted a self-executing resolution that expressly deemed the House to have concurred in the Senate amendment with the appended House amendment. The resolution and the separately engrossed H.R. 1520 amendment remain distinct official records."
+  },
+  {
+    "from": "house-floor-rule-1438-engrossed",
+    "from_section": "Sections 1 and 2",
+    "to": "house-passed",
+    "to_section": "House-passed text",
+    "relationship": "Adopted rule governing consideration of the FY2027 defense bill; it deems the substitute in Rules Committee Print 119-33 adopted and permits specified additional amendments. Neither this rule nor its adoption is final passage of the defense bill."
   }
 ]
