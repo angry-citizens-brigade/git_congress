@@ -722,5 +722,35 @@
     "disposition_note": "Official House-engrossed edition. Its operative words and numbers match the floor printing; this does not by itself establish any later Senate action or completed enrollment.",
     "branch": "119th-congress/house-concurrent-resolution-128-organ-bill-enrollment-title-correction",
     "commit": "4cdb28b60e76d079aa49a3fe5b46ffd85ad31ef6"
+  },
+  {
+    "id": "organ-senate-effective-date-proposals-7051-through-7055",
+    "document_type": "Proposed Senate amendments",
+    "released_by": "U.S. Senate",
+    "released_at": null,
+    "official_source_date": "2026-12-09",
+    "release_time_precision": "date-only",
+    "date_basis": "Congressional Record issue date; exact public posting time not established",
+    "retrieved_at": "2026-12-12T10:02:22+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "source_url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/pdf/CREC-2026-12-09-senate.pdf#page=39",
+    "sha256": "585bb6bd5a0cbb409c5ccc48814540c54770d1f6febfa7a6f26b58617f418b6f",
+    "source_path": "119th-congress/linked-documents/senate-effective-date-proposals-7051-through-7055-to-house-bill-1520/CREC-2026-12-09-senate.pdf",
+    "text_path": "119th-congress/linked-documents/senate-effective-date-proposals-7051-through-7055-to-house-bill-1520/proposed-amendment-text.txt",
+    "comparison_sha256": "09153d09001f4d68adb885f86b2128b10e74ebc511ff23559b2fe7e64899687c",
+    "bill": "H.R. 1520",
+    "amendments": [
+      "S.Amdt. 7051",
+      "S.Amdt. 7052",
+      "S.Amdt. 7053",
+      "S.Amdt. 7054",
+      "S.Amdt. 7055"
+    ],
+    "submitted_by": "Senate Majority Leader John Thune (R–SD)",
+    "edition": "Five separately numbered proposals as printed together in the Congressional Record",
+    "extraction": "Extract the complete five numbered items from the Text of Amendments column in PDF page 39, from SA 7051 up to but not including SA 7056. Preserve wording and numbering; join layout-only line wrap hyphens.",
+    "disposition_note": "The proposals would change when the bill took effect, not cut off Iran war funding. The official records establish the proposals, not adoption. No bill text was changed in this mirror.",
+    "branch": "119th-congress/linked-documents",
+    "commit": "59f7988c6f34f1e9e852018ffed2d9b0aa8ebf78"
   }
 ]
