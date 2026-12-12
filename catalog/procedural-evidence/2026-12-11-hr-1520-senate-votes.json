@@ -1,5 +1,25 @@
 [
   {
+    "roll_call": 303,
+    "date": "2026-12-11",
+    "bill": "H.R. 1520",
+    "related_release": "organ-house-funding-passed",
+    "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00303.xml",
+    "source_path": "catalog/procedural-evidence/2026-12-11-senate-roll-call-303.xml",
+    "sha256": "e8702e40129dbe5ef3da8345dc9bad5a8eec2eb263fb98e0d26cd804b8f5db06",
+    "retrieved_at": "2026-12-12T16:05:51+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "question": "Cloture on the motion to agree to the House amendment to the Senate amendment to H.R. 1520",
+    "yeas": 85,
+    "nays": 14,
+    "result": "Cloture Motion Agreed to",
+    "note": "Ended debate on whether to accept the House government funding rewrite. Did not accept that text or decide a separate Iran funding cutoff.",
+    "senate_roll_call_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00303.htm",
+    "senate_roll_call_time_et": "2026-12-11T11:43:00-05:00",
+    "result_reported_at_et": "2026-12-11T12:35:00-05:00",
+    "result_time_source_url": "https://www.dailypress.senate.gov/friday-december-11-2026/"
+  },
+  {
     "roll_call": 304,
     "date": "2026-12-11",
     "bill": "H.R. 1520",
@@ -13,7 +33,11 @@
     "yeas": 70,
     "nays": 25,
     "result": "Motion Agreed to",
-    "note": "Agreed to waive applicable budgetary discipline; did not adopt bill text."
+    "note": "Agreed to waive applicable budgetary discipline; did not adopt bill text.",
+    "senate_roll_call_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00304.htm",
+    "senate_roll_call_time_et": "2026-12-11T19:59:00-05:00",
+    "result_reported_at_et": "2026-12-11T20:39:00-05:00",
+    "result_time_source_url": "https://www.dailypress.senate.gov/friday-december-11-2026/"
   },
   {
     "roll_call": 305,
@@ -29,6 +53,10 @@
     "yeas": 82,
     "nays": 14,
     "result": "Motion Agreed to",
-    "note": "Agreed to concur in the House amendment to the Senate amendment; not a new text edition or enactment."
+    "note": "Agreed to concur in the House amendment to the Senate amendment; not a new text edition or enactment.",
+    "senate_roll_call_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm",
+    "senate_roll_call_time_et": "2026-12-11T20:41:00-05:00",
+    "result_reported_at_et": "2026-12-11T20:55:00-05:00",
+    "result_time_source_url": "https://www.dailypress.senate.gov/friday-december-11-2026/"
   }
 ]
