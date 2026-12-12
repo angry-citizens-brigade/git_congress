@@ -124,5 +124,12 @@
     "to": "house-draft",
     "to_section": "House defense draft (H.R. 8800)",
     "relationship": "Proposed procedure for considering H.R. 8800, including a text substitute and conditional engrossment addition. The House rejected this rule; no provision was added under it."
+  },
+  {
+    "from": "us-israel-defense-technology-cooperation-act-introduced",
+    "from_section": "§2, United States–Israel Defense Technology Cooperation Initiative",
+    "to": "ndaa-11244-published",
+    "to_section": "House defense draft §§1217–1219",
+    "relationship": "Standalone broad initiative remains separately proposed. The draft’s numbered provisions address other cooperation programs; this is a comparison, not adoption or shared Git ancestry."
   }
 ]

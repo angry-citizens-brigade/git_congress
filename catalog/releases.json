@@ -752,5 +752,28 @@
     "disposition_note": "The proposals would change when the bill took effect, not cut off Iran war funding. The official records establish the proposals, not adoption. No bill text was changed in this mirror.",
     "branch": "119th-congress/linked-documents",
     "commit": "59f7988c6f34f1e9e852018ffed2d9b0aa8ebf78"
+  },
+  {
+    "id": "us-israel-defense-technology-cooperation-act-introduced",
+    "document_type": "Bill text",
+    "released_by": "U.S. House of Representatives",
+    "released_at": null,
+    "official_source_date": "2026-10-13",
+    "release_time_precision": "date-only",
+    "date_basis": "Official introduced edition date; exact public posting time not established",
+    "retrieved_at": "2026-12-12T11:02:24+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10796ih/html/BILLS-119hr10796ih.htm",
+    "sha256": "8c5b1542af41866e9f95845232fafb04c07839e3ff8f070728a15004a240985a",
+    "source_path": "119th-congress/house-bill-10796-us-israel-defense-technology-cooperation-act/official-source.html",
+    "text_path": "119th-congress/house-bill-10796-us-israel-defense-technology-cooperation-act/bill-text.txt",
+    "comparison_sha256": "b5ebd41a19f88935143b6a5efcbf657ada550d1ae1fe085ce6dd06a31bf44ce2",
+    "bill": "H.R. 10796",
+    "introduced_by": "Rep. Don Bacon (R–NE-02)",
+    "edition": "Introduced in House (IH)",
+    "extraction": "Preserve the complete GovInfo preformatted text, decoding HTML entities and trimming render-only trailing whitespace.",
+    "disposition_note": "Standalone proposal. It is not text adopted in the December defense draft.",
+    "branch": "119th-congress/house-bill-10796-us-israel-defense-technology-cooperation-act",
+    "commit": "4159188276fe17b8856bf63ccc9700d3f8a9cb88"
   }
 ]
