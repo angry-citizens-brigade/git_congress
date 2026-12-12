@@ -82,5 +82,12 @@
     "to_section": "Published Senate defense bill",
     "relationship": "Proposal submitted to this bill; not an adopted amendment or new live bill snapshot.",
     "from": "ndaa-senate-amendment-6691-proposed"
+  },
+  {
+    "from": "organ-house-funding-passed",
+    "from_section": "Division B §211(a)–(b)",
+    "to": "legislative-branch-agencies-house-engrossed-10204",
+    "to_section": "September 14, 2026 House-engrossed edition, entire bill",
+    "relationship": "Express incorporation by reference and direction to print the bill in an appendix after approval if enacted; not pasted text, proof of enactment, or Git ancestry."
   }
 ]

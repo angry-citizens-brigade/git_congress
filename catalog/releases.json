@@ -535,5 +535,26 @@
     "disposition_note": "The Record says the proposal was submitted and ordered to lie on the table. This record does not establish adoption or revise the live bill text.",
     "branch": "119th-congress/linked-documents",
     "commit": "5d2303637f7e9c88504778443f363017aa07b8a6"
+  },
+  {
+    "id": "legislative-branch-agencies-house-engrossed-10204",
+    "document_type": "Bill text preserved as linked evidence",
+    "bill": "H.R. 10204",
+    "edition": "Engrossed in House (EH)",
+    "released_by": "U.S. House of Representatives",
+    "released_at": null,
+    "official_source_date": "2026-09-14",
+    "release_time_precision": "date-only",
+    "date_basis": "GovInfo edition date; exact public posting time is unknown",
+    "retrieved_at": "2026-12-12T03:04:07+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10204eh/html/BILLS-119hr10204eh.htm",
+    "sha256": "500e700b1694e032198caed61200722115f059ac7ea5069d6450cae0ed131c6e",
+    "source_path": "119th-congress/linked-documents/house-bill-10204-legislative-branch-agencies-clarification-act/BILLS-119hr10204eh.html",
+    "text_path": "119th-congress/linked-documents/house-bill-10204-legislative-branch-agencies-clarification-act/house-engrossed-text.txt",
+    "comparison_sha256": "e034337821e05009ed79515898f51284d00b65d6336e682c0161e64d896df976",
+    "extraction": "Decode the GPO HTML preformatted text and trim outer whitespace; retain line order and wording.",
+    "branch": "119th-congress/linked-documents",
+    "commit": "28553db617c299f2d3f530cacb29c5e2ee85d7b0"
   }
 ]
