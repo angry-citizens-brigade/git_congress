@@ -54,5 +54,12 @@
     "to": "ndaa-defense-surveillance-rule-reported",
     "to_section": "Reported H.Res. 1691, §§1–3",
     "relationship": "Accompanying Rules report; House rejection prevented this rule from taking effect"
+  },
+  {
+    "from": "organ-enrollment-correction-house-floor-printed",
+    "from_section": "Sole resolving clause",
+    "to": "organ-house-funding-passed",
+    "to_section": "Enrolling title of H.R. 1520",
+    "relationship": "House-agreed concurrent resolution directs a title-only correction upon enrollment; not a new funding bill version or final enrollment"
   }
 ]
