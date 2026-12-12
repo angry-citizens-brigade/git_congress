@@ -1,0 +1,22 @@
+{
+  "date": "2025-04-29",
+  "date_precision": "date-only",
+  "bill": "H.R. 1520",
+  "measure": "Charlotte Woodward Organ Transplant Discrimination Prevention Act (H.R. 1520)",
+  "committee": "House Committee on Energy and Commerce",
+  "roll_call": 16,
+  "related_release": "organ-introduced",
+  "source_url": "https://docs.house.gov/meetings/IF/IF00/20250429/118178/CRPT-119-IF00-Vote016-20250429.pdf",
+  "report_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt159/pdf/CRPT-119hrpt159.pdf#page=4",
+  "source_path": "catalog/procedural-evidence/2025-04-29-hr-1520-energy-commerce-roll-call-16.pdf",
+  "sha256": "ba5d2a52f37bcf989417ee1ab6c65885abd8edd94b88d85095703f4028337cbe",
+  "text_path": "catalog/procedural-evidence/2025-04-29-hr-1520-energy-commerce-roll-call-16.csv",
+  "text_sha256": "22bae47bee598cbef5fef9ba6e0e4a7201489ebcb6d7d9f8696fae77c0724aca",
+  "retrieved_at": "2026-12-12T14:02:47+00:00",
+  "retrieved_by": "Git Congress Importer (Brigade)",
+  "yeas": 46,
+  "nays": 1,
+  "present": 0,
+  "unmarked": 7,
+  "note": "Committee vote ordering the bill reported favorably, not House floor passage. The Nay mark is in the minority-side Nay column on Ms. Clarke’s row. An unmarked row is not interpreted as an attendance finding. The PDF header says As of 02/24/2025; the vote sheet is dated 04/29/2025 at the bottom. The CSV retains labels as printed and uses the position of each mark to distinguish Yeas and Nays."
+}
