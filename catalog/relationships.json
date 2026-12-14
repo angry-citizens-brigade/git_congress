@@ -131,5 +131,12 @@
     "to": "ndaa-11244-published",
     "to_section": "House defense draft §§1217–1219",
     "relationship": "Standalone broad initiative remains separately proposed. The draft’s numbered provisions address other cooperation programs; this is a comparison, not adoption or shared Git ancestry."
+  },
+  {
+    "from": "organ-house-funding-explanatory-statement-2026-12-09",
+    "from_section": "Published explanatory material",
+    "to": "organ-house-funding-passed",
+    "to_section": "House amendment to H.R. 1520",
+    "relationship": "Accompanying explanatory statement in the Congressional Record. Not itself the bill text, an enrollment, or a vote."
   }
 ]
