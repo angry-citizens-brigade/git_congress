@@ -904,5 +904,26 @@
     "disposition_note": "Explanatory material submitted for H.Res. 1689, accompanying the House amendment to H.R. 1520. It is neither the bill text nor the enrolled print.",
     "branch": "119th-congress/linked-documents",
     "commit": "a901883270624f7bca1c445f59e7fa9d7b0c6096"
+  },
+  {
+    "id": "organ-senate-amendment-7059-proposed",
+    "bill": "H.R. 1520",
+    "document_type": "Proposed amendment",
+    "released_by": "U.S. Senate",
+    "released_at": null,
+    "official_source_date": "2026-12-10",
+    "release_time_precision": "date-only",
+    "date_basis": "Congressional Record issue date; public posting clock not established",
+    "retrieved_at": "2026-12-14T09:37:42+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "source_url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6174-5.htm",
+    "sha256": "e384d51f6f008828e53473328fe3267de9b0cafc20e3a94cfcb7f1b27423e8d7",
+    "text_sha256": "7574786e9c6ebe60a2ff13afc1598cf68eba022e827cc380b48759ea73e59be8",
+    "source_path": "119th-congress/linked-documents/house-bill-1520-senate-amendment-7059-proposed/official-source.html",
+    "text_path": "119th-congress/linked-documents/house-bill-1520-senate-amendment-7059-proposed/amendment-text.txt",
+    "branch": "119th-congress/linked-documents",
+    "commit": "48a1f0e96096b41a34ada6e58040ca1060b85e0b",
+    "amendment": "S.Amdt. 7059",
+    "disposition": "Submitted; ordered to lie on the table. Not adopted into the bill."
   }
 ]
