@@ -8,7 +8,7 @@ It didn’t vanish. The House rewrite of the **Charlotte Woodward Organ Transpla
 
 ## What you’re looking at
 
-**Git Congress is the paper trail. [Flock Congress](https://flock-congress.pages.dev/) is the map.** Flock shows a bill’s procedural steps. This repository preserves what a particular version actually said. You don’t need Flock or prior Git experience for the walkthrough. This is a **public pilot**: you can browse the repository and open its official sources without a GitHub account. The examples are read-only; you won’t need to edit, commit, or push.
+**Git Congress is the paper trail. [Flock Congress](https://flock-congress.pages.dev/) is the map.** Flock shows a bill’s procedural steps. This repository preserves what a particular version actually said. You don’t need Flock or prior Git experience for the walkthrough. This is a **public pilot** (focused on war-related bills for now): you can browse the repository and open its official sources without a GitHub account. The examples are read-only; you won’t need to edit, commit, or push.
 
 | Where | What’s there |
 | --- | --- |
@@ -93,7 +93,7 @@ git --no-pager blame -M -L 4276,4284 7fdb8d5 -- "$bill"
 
 ## How the paper trail is built
 
-1. **Find the official release, then work backward.** Use Flock to find the event; verify exact wording and status with the official record. Check earlier versions, referrals, proposals, and votes. Record missing history rather than filling it in by inference.
+1. **Find the official release, then work backward.** Use [Flock Congress](https://flock-congress.pages.dev/) to find the event; verify exact wording and status with the official record. Check earlier versions, referrals, proposals, and votes. Record missing history rather than filling it in by inference.
 2. **Save the original and a comparison copy.** Keep the raw official file and its SHA-256 checksum. Use plain text for Git diffs and line-by-line attribution. An imported PDF must have a checked text companion; use reviewed OCR or transcription when it has no usable text layer. The [PDF rules](docs/pilot.md#pdf-releases) explain the difference between source and comparison commits.
 3. **Record who released it and when.** The Git author marked **[mirror]** is the releasing chamber, committee, or office, not necessarily the writer. A committee roster is not a list of yes votes or coauthors. The importer is the Git committer. **Retrieved at / Retrieved by** record when and by whom the file was fetched. A date-only record has no known release time; Git’s noon UTC placeholder is not evidence.
 4. **Keep procedure separate from the text.** A proposed amendment is like a pull request. Adoption is like approval to merge into that chamber’s working version; only mirror an actual text merge when the adoption, base, and resulting text are verified. Between unrelated branches, link the exact two sections. Don’t create a Git merge to imply ancestry that the records don’t establish.
