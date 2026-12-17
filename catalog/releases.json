@@ -1016,5 +1016,30 @@
     "comparison_sha256": "fe9c92982d85063f2b9927da8814ed65564a68be46a25bc3e188757322f2ff6e",
     "extraction": "GovInfo XML form and legislative section with inline cross-references retained; reported insertions and deletions displayed explicitly in brackets.",
     "disposition_note": "Introduced by Sen. Lisa Murkowski; referred to the Senate Committee on Energy and Natural Resources. Memorial authority through September 30, 2032."
+  },
+  {
+    "commit": "d7939ee0d705308d4b2dc2b3eab45cf745858a97",
+    "source_path": "119th-congress/senate-bill-1353-second-division-memorial-and-surveillance-extension/historical-editions/2026-07-23-rs/official-source.xml",
+    "text_path": "119th-congress/senate-bill-1353-second-division-memorial-and-surveillance-extension/historical-editions/2026-07-23-rs/bill-text.txt",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1353rs/xml/BILLS-119s1353rs.xml",
+    "sha256": "499c7f768d48d6d4d1ca290bf757a753737a9874fb3629dd0dce8017c3279bc0",
+    "released_by": "U.S. Senate",
+    "released_at": null,
+    "id": "s1353-reported",
+    "bill": "S. 1353",
+    "document_type": "Bill text",
+    "edition": "Reported in Senate",
+    "official_source_date": "2026-07-23",
+    "release_time_precision": "date-only",
+    "date_basis": "Official GovInfo bill print; public posting clock not established. Git author date uses noon UTC as a placeholder.",
+    "retrieved_at": "2026-12-17T08:02:10+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "branch": "119th-congress/senate-bill-1353-second-division-memorial-and-surveillance-extension",
+    "comparison_sha256": "b1030f5bfc75d5f65b2be9101880001702e9e08512e1bf5ce7804e6ce3f2b940",
+    "extraction": "GovInfo XML form and legislative section with inline cross-references retained; reported insertions and deletions displayed explicitly in brackets.",
+    "disposition_note": "Reported by Sen. Mike Lee from the Senate Committee on Energy and Natural Resources, with an amendment proposing to change 2032 to 2033. The committee had ordered the bill favorably reported with an amendment on February 4, 2026. This print does not establish Senate adoption.",
+    "procedural_evidence": [
+      "https://www.govinfo.gov/content/pkg/CREC-2026-02-04/html/CREC-2026-02-04-pt1-PgD155.htm"
+    ]
   }
 ]
