@@ -994,5 +994,27 @@
     "extraction": "macOS PDFKit text layer; all 4 pages contain selectable text. PDF layout and printing metadata retained; use original for exact visual wording.",
     "pdf_pages": 4,
     "commit": "958472cc4cf0337dc527b4d08347b3267627fb57"
+  },
+  {
+    "commit": "297689ccf313df13ca6481a8b2b6835b3a2f8986",
+    "source_path": "119th-congress/senate-bill-1353-second-division-memorial-and-surveillance-extension/historical-editions/2025-04-08-is/official-source.xml",
+    "text_path": "119th-congress/senate-bill-1353-second-division-memorial-and-surveillance-extension/historical-editions/2025-04-08-is/bill-text.txt",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1353is/xml/BILLS-119s1353is.xml",
+    "sha256": "b7efd8aefaa08fc7c20602e1b6f2d5e2cc425102c23df069e1789adec74c991f",
+    "released_by": "U.S. Senate",
+    "released_at": null,
+    "id": "s1353-introduced",
+    "bill": "S. 1353",
+    "document_type": "Bill text",
+    "edition": "Introduced in Senate",
+    "official_source_date": "2025-04-08",
+    "release_time_precision": "date-only",
+    "date_basis": "Official GovInfo bill print; public posting clock not established. Git author date uses noon UTC as a placeholder.",
+    "retrieved_at": "2026-12-17T08:02:07+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "branch": "119th-congress/senate-bill-1353-second-division-memorial-and-surveillance-extension",
+    "comparison_sha256": "fe9c92982d85063f2b9927da8814ed65564a68be46a25bc3e188757322f2ff6e",
+    "extraction": "GovInfo XML form and legislative section with inline cross-references retained; reported insertions and deletions displayed explicitly in brackets.",
+    "disposition_note": "Introduced by Sen. Lisa Murkowski; referred to the Senate Committee on Energy and Natural Resources. Memorial authority through September 30, 2032."
   }
 ]
