@@ -1041,5 +1041,30 @@
     "procedural_evidence": [
       "https://www.govinfo.gov/content/pkg/CREC-2026-02-04/html/CREC-2026-02-04-pt1-PgD155.htm"
     ]
+  },
+  {
+    "commit": "510b1cc21256fe5fefb0bb6c7bc78901ac9b6c2b",
+    "source_path": "119th-congress/senate-bill-1353-second-division-memorial-and-surveillance-extension/historical-editions/2026-11-12-es/official-source.xml",
+    "text_path": "119th-congress/senate-bill-1353-second-division-memorial-and-surveillance-extension/historical-editions/2026-11-12-es/bill-text.txt",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1353es/xml/BILLS-119s1353es.xml",
+    "sha256": "f2806ca8c678b2dda89d4bab52be143852f2b10dc0fdc4c2d00a1ceb3b66be27",
+    "released_by": "U.S. Senate",
+    "released_at": null,
+    "id": "s1353-senate-passed",
+    "bill": "S. 1353",
+    "document_type": "Bill text",
+    "edition": "Engrossed in Senate",
+    "official_source_date": "2026-11-12",
+    "release_time_precision": "date-only",
+    "date_basis": "Official GovInfo bill print; public posting clock not established. Git author date uses noon UTC as a placeholder.",
+    "retrieved_at": "2026-12-17T08:02:14+00:00",
+    "retrieved_by": "Git Congress Importer (Brigade)",
+    "branch": "119th-congress/senate-bill-1353-second-division-memorial-and-surveillance-extension",
+    "comparison_sha256": "117d4d5e5f49c7b53da333fdf7b965f41bb88d4b1390c1985dee8307f7721989",
+    "extraction": "GovInfo XML form and legislative section with inline cross-references retained; reported insertions and deletions displayed explicitly in brackets.",
+    "disposition_note": "Senate passed the bill with the committee amendment by unanimous consent. Memorial authority through September 30, 2033. No surveillance extension is in this edition.",
+    "procedural_evidence": [
+      "https://www.govinfo.gov/content/pkg/CREC-2026-11-12/html/CREC-2026-11-12-pt1-PgD1017.htm"
+    ]
   }
 ]
